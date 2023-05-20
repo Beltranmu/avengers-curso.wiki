@@ -4,7 +4,8 @@
 
 ```
 npm instal
-o
+```
+```
 yarn instal
 ```
 
