@@ -9,4 +9,4 @@ npm instal
 yarn instal
 ```
 
-3. ejecutar ```npm start```
+3. Ejecutar ```npm start```
