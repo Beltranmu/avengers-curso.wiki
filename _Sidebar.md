@@ -1,6 +1,6 @@
-[Home](Home)
+#[Home](Home)
 
-1. [Informacion](About)
+1. ##[Informacion](About)
 
 
 ### Footer
